@@ -13,6 +13,8 @@ import net.minecraft.resources.ResourceLocation;
 public class OlympiaClient implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
+		// soundtrack: Minecraft Music (cues in assets/olympia/music_cues.json)
+		ModMusic.init("olympia", net.minecraft.resources.ResourceLocation.fromNamespaceAndPath("olympia", "music_cues.json"), "olympia");
 		// textures with transparent pixels: without a cutout layer they render with a black background
 		BlockRenderLayerMap.INSTANCE.putBlocks(RenderType.cutout(), OlympiaBlocks.LAUREL, OlympiaBlocks.OLIVE_LEAVES);
 		dev.shadw.olympia.mobs.GeneratedMobsClient.initClient();

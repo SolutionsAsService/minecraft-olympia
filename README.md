@@ -61,3 +61,9 @@ sh playtest/run.sh                                            # rebuild the test
 ## Credit
 
 All work in this repository is credited only to SolutionsAsService.
+
+## Music
+
+Olympia carries its own soundtrack, from [minecraft-mod-music](https://github.com/SolutionsAsService/minecraft-mod-music) ([listen](https://minecraft-mod-music.shadw.app/)): six tracks: Morning on the Agora (day), Olive Groves at Dusk (night), Temple of Zeus (near any god's altar), The Labyrinth (underground), The Minotaur (boss fight), Champion of Olympus (high ground, y 130 and up).
+It is client-side only. A client tick looks at the surroundings once a second (boss close by, altar close by, height, sky, time, the mod's own biome tags) and fades a streamed track in and out; vanilla music waits while one plays; volume follows the Music slider. What plays where is data: `assets/olympia/music_cues.json`. `/olympiamusic on | off | skip` controls it. Written by `tools/wire_mods.py` in minecraft-mod-music; the tracks are `assets/olympia/sounds/music/*.ogg`.
+Checked: the mod compiles against 1.21.4 with the Mojang mappings, `shadw-mod validate` and `lint` pass, every sound event resolves to a file. **Not checked:** that it runs in a client, how the tracks sound in play, and the cue radii and heights, which are first guesses.

@@ -1,0 +1,50 @@
+{
+  "music.olympia_agora_morning": {
+    "sounds": [
+      {
+        "name": "olympia:music/olympia_agora_morning",
+        "stream": true
+      }
+    ]
+  },
+  "music.olympia_olive_dusk": {
+    "sounds": [
+      {
+        "name": "olympia:music/olympia_olive_dusk",
+        "stream": true
+      }
+    ]
+  },
+  "music.olympia_temple_of_zeus": {
+    "sounds": [
+      {
+        "name": "olympia:music/olympia_temple_of_zeus",
+        "stream": true
+      }
+    ]
+  },
+  "music.olympia_labyrinth": {
+    "sounds": [
+      {
+        "name": "olympia:music/olympia_labyrinth",
+        "stream": true
+      }
+    ]
+  },
+  "music.olympia_minotaur": {
+    "sounds": [
+      {
+        "name": "olympia:music/olympia_minotaur",
+        "stream": true
+      }
+    ]
+  },
+  "music.olympia_olympus": {
+    "sounds": [
+      {
+        "name": "olympia:music/olympia_olympus",
+        "stream": true
+      }
+    ]
+  }
+}

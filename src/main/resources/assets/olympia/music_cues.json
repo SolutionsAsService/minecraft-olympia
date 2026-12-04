@@ -1,0 +1,35 @@
+{
+  "namespace": "olympia",
+  "home_biome_tags": [
+    "olympia:has_structure/olive_grove",
+    "olympia:has_structure/temple_of_zeus",
+    "olympia:has_structure/hermes_shrine"
+  ],
+  "bosses": [
+    {
+      "entity": "olympia:minotaur",
+      "track": "olympia_minotaur",
+      "range": 64
+    }
+  ],
+  "shrine_block_suffixes": [
+    "_altar"
+  ],
+  "day": [
+    "olympia_agora_morning"
+  ],
+  "night": [
+    "olympia_olive_dusk"
+  ],
+  "shrine": [
+    "olympia_temple_of_zeus"
+  ],
+  "underground": [
+    "olympia_labyrinth"
+  ],
+  "high": [
+    "olympia_olympus"
+  ],
+  "high_y": 130,
+  "high_anywhere": true
+}
