@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "olympia:colossus_of_rhodes",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 40,
+    "separation": 14,
+    "salt": 9123433
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "olympia:labyrinth_of_the_minotaur",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 44,
+    "separation": 14,
+    "salt": 9123432
+  }
+}

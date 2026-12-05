@@ -62,6 +62,9 @@ def write_lang():
     mobs = Path(__file__).resolve().parent / "mobs_lang.json"   # written by `shadw-mod mob gen`
     if mobs.exists():
         entries.update(json.loads(mobs.read_text(encoding="utf-8")))
+    more = Path(__file__).resolve().parent / "terraria_structures_lang.json"   # written by tools/gen_terraria_structures.py
+    if more.exists():
+        entries.update(json.loads(more.read_text(encoding="utf-8")))
     path.write_text(json.dumps(entries, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 

@@ -19,6 +19,11 @@ A thread through every pillar the master design names, small but whole:
 - **The Thunderbolt of Zeus** (lightning where you look, only once Zeus has named you Favored) and the **Thread of Ariadne** (tie it,
   then it points the way back), **ambrosia**, and **thirteen divine potions** with their ingredients.
 - **Structures**: eleven temples, a roadside shrine of Hermes, olive groves, Greek ruins, each with a chest.
+- **Seven translated Terraria structures** (Temple of Olympus, Labyrinth of the Minotaur, Colossus of Rhodes, Oracle Shrine,
+  Pharos Lighthouse, Marble Arch, Crypt of Hades): built from the Terraria blueprints in `terraria-olmypia` by the shared
+  `tools/shadwlib` converter, with the mod's own marble, copper and doric column blocks and Terraria loot mapped to Olympia items.
+  Coast ones spawn on beaches and stony shores, the Crypt underground. Rungs reached: generated, linted, read back from the NBT
+  and rendered isometrically; not loaded in a server or Gradle-built (no JDK on the machine).
 - **The Labyrinth**: a seeded maze of three-wide corridors under a marble pavilion, three variants, treasure at the dead ends,
   and the **Minotaur** in the hall at its centre. It hunts through the maze, charges, slams, enrages below half health, and has a boss bar.
 - **Creatures**: hoplite, cyclops, Minotaur (the zombie model with painted skins).
@@ -51,6 +56,8 @@ Textures, models, structures, loot, recipes, worldgen and the site are generated
 ```
 python3 tools/gen_content.py && python3 tools/gen_assets.py   # textures, models, lang
 python3 tools/gen_structures.py                               # the .nbt structure files
+python3 tools/snapshot_blueprints.py && python3 tools/gen_terraria_structures.py   # translated Terraria structures
+python3 tools/gen_site_structures.py                          # their site section
 python3 tools/gen_data.py                                     # loot, recipes, tags, worldgen, advancements
 python3 _src/build_site.py                                    # the site
 sh playtest/run.sh                                            # rebuild the test world and take every photograph
